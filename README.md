@@ -175,3 +175,12 @@ To cite [MetaGPT](https://openreview.net/forum?id=VtmBAGCN7o) in publications, p
 ```
 
 For more work, please refer to [Academic Work](docs/ACADEMIC_WORK.md).
+
+---
+
+### Créditos e fonte original
+
+Este repositório é um fork de [FoundationAgents/MetaGPT](https://github.com/FoundationAgents/MetaGPT), criado e mantido pelos autores originais. Todo o crédito é deles.  
+Licença: MIT License (mantida sem alterações).
+
+**Fonte original:** https://github.com/FoundationAgents/MetaGPT
